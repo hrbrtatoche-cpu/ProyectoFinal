@@ -278,7 +278,7 @@ elif module == "Ley de Biot–Savart":
         st.caption(f"Componentes en el punto: Bx = {Bvec[0]:.3e} T · By = {Bvec[1]:.3e} T · Bz = {Bvec[2]:.3e} T")
     st.markdown("**Interpretación:** al aumentar el número de segmentos, la aproximación discreta converge al resultado de la integral para esta geometría.")
 
-elif module == "Laboratorio comparativo":
+elif module == "Comparativo":
     st.subheader("4. Laboratorio de relaciones físicas")
     experiment=st.selectbox("Experimento",["Campo de hilo: B frente a I y r","Espira: B frente a N e I","Lorentz: fuerza frente al ángulo"])
     if experiment=="Campo de hilo: B frente a I y r":
