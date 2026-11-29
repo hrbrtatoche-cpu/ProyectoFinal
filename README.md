@@ -1,6 +1,6 @@
-# ElectroMag Lab
+# Conceptos de Magnetismo
 
-Simulador interactivo de fundamentos de electromagnetismo basado en el proyecto académico.
+Simulador interactivo.
 
 ## Requisitos
 - Python 3.10 o superior
