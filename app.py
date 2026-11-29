@@ -25,7 +25,6 @@ st.markdown("""
 
 st.sidebar.title("Selecciona tema")
 module = st.sidebar.radio(
-    ,
     ["Inicio", "Campo magnético", "Fuerza de Lorentz", "Ley de Biot–Savart", "Comparativo"],
 )
 st.sidebar.markdown("---")
