@@ -23,8 +23,9 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-st.sidebar.title("Selecciona tema")
+st.sidebar.title("MODULOS")
 module = st.sidebar.radio(
+    "Selecciona tema",
     ["Inicio", "Campo magnético", "Fuerza de Lorentz", "Ley de Biot–Savart", "Comparativo"],
 )
 st.sidebar.markdown("---")
