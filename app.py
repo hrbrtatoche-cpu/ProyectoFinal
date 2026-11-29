@@ -279,7 +279,7 @@ elif module == "Ley de Biot–Savart":
     st.markdown("**Interpretación:** al aumentar el número de segmentos, la aproximación discreta converge al resultado de la integral para esta geometría.")
 
 elif module == "Comparativo":
-    st.subheader("4. Laboratorio de relaciones físicas")
+    st.subheader("4. Relaciones físicas")
     experiment=st.selectbox("Experimento",["Campo de hilo: B frente a I y r","Espira: B frente a N e I","Lorentz: fuerza frente al ángulo"])
     if experiment=="Campo de hilo: B frente a I y r":
         I=st.slider("Corriente fija I (A)",1.0,100.0,10.0,1.0)
