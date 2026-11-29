@@ -8,7 +8,7 @@ MU0 = 4 * np.pi * 1e-7
 E_CHARGE = 1.602176634e-19
 M_ELECTRON = 9.1093837015e-31
 
-st.set_page_config(page_title="ElectroMag Lab", page_icon="🧲", layout="wide")
+st.set_page_config(page_title="Conceptos Básicos del Magnetismo", page_icon="🧲", layout="wide")
 
 st.markdown("""
 <style>
@@ -18,18 +18,18 @@ st.markdown("""
 .metric-note {font-size:.82rem;color:gray;}
 </style>
 <div class="hero">
-<h1>🧲 ElectroMag Lab</h1>
-<p>Simulador interactivo de fundamentos de electromagnetismo · SI</p>
+<h1>🧲Conceptos Básicos del Magnetismo</h1>
+<p>Simulador interactivo</p>
 </div>
 """, unsafe_allow_html=True)
 
 st.sidebar.title("Panel de navegación")
 module = st.sidebar.radio(
-    "Selecciona un laboratorio",
-    ["Inicio", "Campo magnético", "Fuerza de Lorentz", "Ley de Biot–Savart", "Laboratorio comparativo"],
+    "Selecciona tema",
+    ["Inicio", "Campo magnético", "Fuerza de Lorentz", "Ley de Biot–Savart", "Comparativo"],
 )
 st.sidebar.markdown("---")
-st.sidebar.caption("Modelo magnetostático en vacío, salvo indicación contraria.")
+st.sidebar.caption("Modelo magnetostático en vacío")
 st.sidebar.caption("Constante: μ₀ = 4π × 10⁻⁷ H/m")
 
 def fmt_tesla(x):
@@ -119,12 +119,11 @@ if module == "Inicio":
     c1.info("**Campo magnético**\n\nCómo cambia B al modificar la corriente o la distancia al conductor.")
     c2.info("**Fuerza de Lorentz**\n\nCómo el campo desvía una partícula cargada y determina el radio de giro.")
     c3.info("**Biot–Savart**\n\nCómo se suman las contribuciones de pequeños segmentos de corriente.")
-    st.markdown("### Ruta recomendada para la exposición")
+    st.markdown("### Ruta")
     st.write("1. Comienza con el conductor rectilíneo y la regla de la mano derecha.")
     st.write("2. Cambia a la espira y al solenoide para comparar geometrías.")
     st.write("3. Muestra la trayectoria de una partícula en un campo uniforme.")
     st.write("4. Cierra con la integración numérica de Biot–Savart y su comparación analítica.")
-    st.warning("Alcance: esta versión modela corrientes estacionarias y campos prescritos. No representa todavía materiales ferromagnéticos no lineales, histéresis ni propagación de ondas electromagnéticas.")
 
 elif module == "Campo magnético":
     st.subheader("1. Campo magnético producido por corrientes")
@@ -315,4 +314,11 @@ elif module == "Laboratorio comparativo":
         st.write("Conclusión esperada: la fuerza es nula para movimiento paralelo y máxima para movimiento perpendicular.")
 
 st.markdown("---")
-st.caption("ElectroMag Lab · Herramienta didáctica de cálculo y visualización. Resultados sujetos a los supuestos físicos indicados en cada módulo.")
+st.caption("Atoche Mena, Herbert Leonel U25240945")
+st.caption("Castro Inga, Karen Noemi U25213347")
+st.caption("Coronado Huaman, Andrea Alexandra U24237184")
+st.caption("Diaz Valverde, Rosa U23309224")
+st.caption("Espinoza Santos, Niber Yorji U23263522")
+st.caption("Flores Castro, Yeisi Alessandra U25237501")
+st.caption("Llerena Montalvo, José U20101382")
+st.caption("Villaflor Quiroz, Edinson U24310418")
