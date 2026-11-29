@@ -23,9 +23,9 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-st.sidebar.title("Panel de navegación")
+st.sidebar.title("Selecciona tema")
 module = st.sidebar.radio(
-    "Selecciona tema",
+    ,
     ["Inicio", "Campo magnético", "Fuerza de Lorentz", "Ley de Biot–Savart", "Comparativo"],
 )
 st.sidebar.markdown("---")
@@ -106,10 +106,9 @@ def circular_wire_points(radius, n=500, z0=0):
     return np.column_stack([radius*np.cos(t), radius*np.sin(t), np.full_like(t,z0)])
 
 if module == "Inicio":
-    st.subheader("Panel principal")
     st.write("Explora las relaciones entre corriente eléctrica, campo magnético y movimiento de cargas. Los resultados se calculan con las ecuaciones físicas indicadas en cada módulo.")
     metric_row([
-        ("Módulos disponibles", "4 laboratorios"),
+        ("Módulos disponibles", "4"),
         ("Sistema de unidades", "SI"),
         ("Modelo principal", "Magnetostática"),
         ("Visualización", "2D / 3D"),
